@@ -9,7 +9,7 @@ SEP helps organizations track employee training requests from submission through
 ### Core features
 
 - Role-based requestor, approver, and RTS workflows
-- Employee retraining request creation and search
+- Employee training request creation and search
 - Pending, approved, cancelled, and completed request views
 - Employee, position, section, training, and schedule records
 - Printable/exportable request information
