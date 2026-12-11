@@ -1,6 +1,6 @@
-# SEP Training System
+# Suspended Employees Portal
 
-SEP is a PHP and MariaDB/MySQL web application for managing employee training requests. It provides requestor, approver, and RTS dashboards for submitting, approving, cancelling, and completing training requests.
+SEP (Suspended Employees Portal) is a PHP and MariaDB/MySQL web application for managing retraining requests for employees subject to retraining. It provides requestor, approver, and RTS dashboards for submitting, approving, cancelling, and completing requests.
 
 ## Features
 
